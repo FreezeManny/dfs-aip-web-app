@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/FreezeManny/dfs-aip-web-app/compare/v1.0.2...v1.0.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** bump the python group in /webui/backend with 2 updates ([#65](https://github.com/FreezeManny/dfs-aip-web-app/issues/65)) ([50b8a11](https://github.com/FreezeManny/dfs-aip-web-app/commit/50b8a111fb8be3130d25319f7e9d1e3589c5da55))
+
 ## [1.0.2](https://github.com/FreezeManny/dfs-aip-web-app/compare/v1.0.1...v1.0.2) (2026-11-21)
 
 
