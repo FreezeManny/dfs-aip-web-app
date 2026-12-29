@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.5](https://github.com/FreezeManny/dfs-aip-web-app/compare/v1.0.4...v1.0.5) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump the bun group across 1 directory with 14 updates ([#74](https://github.com/FreezeManny/dfs-aip-web-app/issues/74)) ([0834ba9](https://github.com/FreezeManny/dfs-aip-web-app/commit/0834ba92c0e11153d96c561691c99c961f374a92))
+* **deps:** bump the python group across 1 directory with 5 updates ([#73](https://github.com/FreezeManny/dfs-aip-web-app/issues/73)) ([50a3f64](https://github.com/FreezeManny/dfs-aip-web-app/commit/50a3f64cb8c3c5d4966102dbb2b4ed3023d9a92b))
+
 ## [1.0.4](https://github.com/FreezeManny/dfs-aip-web-app/compare/v1.0.3...v1.0.4) (2026-12-07)
 
 
